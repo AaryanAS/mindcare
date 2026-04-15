@@ -1,0 +1,70 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Mindcare" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:colorBackground">@color/bg_soft</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/text_main</item>
+
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Mindcare.Large</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Mindcare.Medium</item>
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Mindcare.Small</item>
+    </style>
+
+    <style name="Theme.Mindcare" parent="Base.Theme.Mindcare" />
+
+    <!-- Cute & Creative Shapes -->
+    <style name="ShapeAppearance.Mindcare.Small" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Mindcare.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerSize">28dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Mindcare.Large" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerSize">40dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Mindcare.Bubbly.Small" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <!-- Asymmetric Bubbly Shape -->
+    <style name="ShapeAppearance.Mindcare.Bubbly" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerSizeTopLeft">48dp</item>
+        <item name="cornerSizeTopRight">20dp</item>
+        <item name="cornerSizeBottomRight">48dp</item>
+        <item name="cornerSizeBottomLeft">20dp</item>
+    </style>
+
+    <!-- Wellness Card Styles -->
+    <style name="WellnessCardStyle">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">170dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_margin">10dp</item>
+        <item name="cardCornerRadius">32dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="BubblyCardStyle" parent="WellnessCardStyle">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.Mindcare.Bubbly</item>
+    </style>
+
+    <style name="MindcareChipStyle" parent="Widget.Material3.Chip.Filter">
+        <item name="android:textColor">@color/chip_text_color_selector</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="chipBackgroundColor">@color/chip_background_selector</item>
+        <item name="chipStrokeColor">@color/mood_chip_stroke</item>
+        <item name="chipStrokeWidth">1.5dp</item>
+        <item name="chipIconTint">@color/chip_text_color_selector</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Mindcare.Bubbly.Small</item>
+    </style>
+
+</resources>

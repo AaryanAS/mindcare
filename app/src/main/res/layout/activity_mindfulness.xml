@@ -1,0 +1,616 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_mindfulness_glass"
+    tools:context=".MindfulnessActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        app:elevation="0dp">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:contentInsetStart="24dp"
+            app:contentInsetEnd="24dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/btnBack"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_centerVertical="true"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="0dp"
+                    app:cardBackgroundColor="#33FFFFFF"
+                    app:strokeWidth="1dp"
+                    app:strokeColor="#80FFFFFF">
+                    <ImageView
+                        android:id="@+id/ivBack"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:padding="10dp"
+                        android:src="@drawable/ic_arrow_back"
+                        app:tint="@color/text_main"
+                        android:contentDescription="@string/back" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <TextView
+                    android:id="@+id/tvHeaderTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:text="@string/mindfulness_label"
+                    android:textColor="@color/text_main"
+                    android:textSize="17sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.05" />
+
+                <ImageView
+                    android:id="@+id/btnMenu"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:src="@drawable/ic_more_vert"
+                    app:tint="@color/text_main"
+                    android:contentDescription="@string/menu" />
+
+            </RelativeLayout>
+        </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/nsvMain"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingBottom="80dp"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingTop="16dp">
+
+            <!-- Header Section -->
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/find_your_calm"
+                android:textColor="@color/text_main"
+                android:textSize="36sp"
+                android:fontFamily="serif"
+                android:textStyle="italic"
+                android:letterSpacing="-0.01" />
+
+            <TextView
+                android:id="@+id/tvSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/mindfulness_subtitle"
+                android:textColor="@color/text_sub"
+                android:textSize="16sp"
+                android:fontFamily="serif"
+                android:lineSpacingExtra="4dp" />
+
+            <!-- Category Grid -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:columnCount="2"
+                android:alignmentMode="alignMargins"
+                android:columnOrderPreserved="false"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+                <!-- Meditation -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardMeditation"
+                    android:layout_width="0dp"
+                    android:layout_height="160dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    app:cardElevation="0dp"
+                    app:cardBackgroundColor="@android:color/transparent"
+                    app:strokeWidth="0dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <View
+                            android:id="@+id/bgMeditation"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/bg_glass_card_refined" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:padding="20dp"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:layout_width="48dp"
+                                android:layout_height="48dp"
+                                android:src="@drawable/guided_med"
+                                android:padding="8dp"
+                                android:background="@drawable/bg_play_button_glass"
+                                app:tint="@color/accent_purple" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="16dp"
+                                android:text="@string/guided_meditation"
+                                android:textColor="@color/text_main"
+                                android:textSize="15sp"
+                                android:fontFamily="sans-serif-medium"
+                                android:gravity="center" />
+                        </LinearLayout>
+                    </FrameLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Breathing -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardBreathing"
+                    android:layout_width="0dp"
+                    android:layout_height="160dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    app:cardElevation="0dp"
+                    app:cardBackgroundColor="@android:color/transparent"
+                    app:strokeWidth="0dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <View
+                            android:id="@+id/bgBreathing"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/bg_glass_card_refined" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:padding="20dp"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:layout_width="48dp"
+                                android:layout_height="48dp"
+                                android:src="@drawable/breathing"
+                                android:padding="8dp"
+                                android:background="@drawable/bg_play_button_glass"
+                                app:tint="@color/mint_deep" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="16dp"
+                                android:text="@string/breathing_exercises"
+                                android:textColor="@color/text_main"
+                                android:textSize="15sp"
+                                android:fontFamily="sans-serif-medium"
+                                android:gravity="center" />
+                        </LinearLayout>
+                    </FrameLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Stress Relief -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardStress"
+                    android:layout_width="0dp"
+                    android:layout_height="160dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    app:cardElevation="0dp"
+                    app:cardBackgroundColor="@android:color/transparent"
+                    app:strokeWidth="0dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <View
+                            android:id="@+id/bgStress"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/bg_glass_card_refined" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:padding="20dp"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:layout_width="48dp"
+                                android:layout_height="48dp"
+                                android:src="@drawable/stress_rel"
+                                android:padding="8dp"
+                                android:background="@drawable/bg_play_button_glass"
+                                app:tint="@color/accent_red" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="16dp"
+                                android:text="@string/stress_relief"
+                                android:textColor="@color/text_main"
+                                android:textSize="15sp"
+                                android:fontFamily="sans-serif-medium"
+                                android:gravity="center" />
+                        </LinearLayout>
+                    </FrameLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Sleep -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardSleep"
+                    android:layout_width="0dp"
+                    android:layout_height="160dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="8dp"
+                    app:cardElevation="0dp"
+                    app:cardBackgroundColor="@android:color/transparent"
+                    app:strokeWidth="0dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <View
+                            android:id="@+id/bgSleep"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/bg_glass_card_refined" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:padding="20dp"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:layout_width="48dp"
+                                android:layout_height="48dp"
+                                android:src="@drawable/sleep"
+                                android:padding="8dp"
+                                android:background="@drawable/bg_play_button_glass"
+                                app:tint="@color/mood_bad" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="16dp"
+                                android:text="@string/sleep_tips"
+                                android:textColor="@color/text_main"
+                                android:textSize="15sp"
+                                android:fontFamily="sans-serif-medium"
+                                android:gravity="center" />
+                        </LinearLayout>
+                    </FrameLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </GridLayout>
+
+            <!-- Sessions Section -->
+            <TextView
+                android:id="@+id/tvSectionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="48dp"
+                android:text="Meditation Activities"
+                android:textColor="@color/text_main"
+                android:textSize="22sp"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="0.02" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:orientation="vertical">
+
+                <!-- Activity Card 1 -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/activity1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardElevation="0dp"
+                    app:cardBackgroundColor="@android:color/transparent"
+                    app:strokeWidth="0dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <View
+                            android:id="@+id/bgAct1"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/bg_glass_card_refined" />
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:padding="16dp">
+
+                            <com.google.android.material.card.MaterialCardView
+                                android:id="@+id/ivActivity1Container"
+                                android:layout_width="54dp"
+                                android:layout_height="54dp"
+                                app:cardCornerRadius="16dp"
+                                app:cardElevation="0dp"
+                                app:cardBackgroundColor="#20FFFFFF"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toBottomOf="parent">
+                                <ImageView
+                                    android:id="@+id/ivActivity1"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:padding="12dp"
+                                    android:src="@drawable/breathing"
+                                    android:background="@drawable/bg_play_button_glass" />
+                            </com.google.android.material.card.MaterialCardView>
+
+                            <TextView
+                                android:id="@+id/tvAct1Title"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="16dp"
+                                android:text="@string/morning_clarity"
+                                android:textColor="@color/text_main"
+                                android:textSize="17sp"
+                                android:fontFamily="sans-serif-medium"
+                                app:layout_constraintStart_toEndOf="@id/ivActivity1Container"
+                                app:layout_constraintTop_toTopOf="@id/ivActivity1Container"
+                                app:layout_constraintEnd_toStartOf="@+id/btnPlay1" />
+
+                            <TextView
+                                android:id="@+id/tvAct1Desc"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:text="@string/morning_clarity_desc"
+                                android:textColor="@color/text_sub"
+                                android:textSize="13sp"
+                                app:layout_constraintStart_toStartOf="@id/tvAct1Title"
+                                app:layout_constraintTop_toBottomOf="@id/tvAct1Title"
+                                app:layout_constraintEnd_toStartOf="@+id/btnPlay1" />
+
+                            <View
+                                android:id="@+id/btnPlay1"
+                                android:layout_width="44dp"
+                                android:layout_height="44dp"
+                                android:background="@drawable/bg_play_button_glass"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toEndOf="parent" />
+
+                            <ImageView
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/ic_play_arrow"
+                                app:tint="@color/brand_primary"
+                                app:layout_constraintStart_toStartOf="@id/btnPlay1"
+                                app:layout_constraintEnd_toEndOf="@id/btnPlay1"
+                                app:layout_constraintTop_toTopOf="@id/btnPlay1"
+                                app:layout_constraintBottom_toBottomOf="@id/btnPlay1" />
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </FrameLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Activity Card 2 -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/activity2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardElevation="0dp"
+                    app:cardBackgroundColor="@android:color/transparent"
+                    app:strokeWidth="0dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <View
+                            android:id="@+id/bgAct2"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/bg_glass_card_refined" />
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:padding="16dp">
+
+                            <com.google.android.material.card.MaterialCardView
+                                android:id="@+id/ivActivity2Container"
+                                android:layout_width="54dp"
+                                android:layout_height="54dp"
+                                app:cardCornerRadius="16dp"
+                                app:cardElevation="0dp"
+                                app:cardBackgroundColor="#20FFFFFF"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toBottomOf="parent">
+                                <ImageView
+                                    android:id="@+id/ivActivity2"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:padding="12dp"
+                                    android:src="@drawable/guided_med"
+                                    android:background="@drawable/bg_play_button_glass" />
+                            </com.google.android.material.card.MaterialCardView>
+
+                            <TextView
+                                android:id="@+id/tvAct2Title"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="16dp"
+                                android:text="Deep Relaxation"
+                                android:textColor="@color/text_main"
+                                android:textSize="17sp"
+                                android:fontFamily="sans-serif-medium"
+                                app:layout_constraintStart_toEndOf="@id/ivActivity2Container"
+                                app:layout_constraintTop_toTopOf="@id/ivActivity2Container"
+                                app:layout_constraintEnd_toStartOf="@+id/btnPlay2" />
+
+                            <TextView
+                                android:id="@+id/tvAct2Desc"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:text="@string/deep_relaxation_subtitle"
+                                android:textColor="@color/text_sub"
+                                android:textSize="13sp"
+                                app:layout_constraintStart_toStartOf="@id/tvAct2Title"
+                                app:layout_constraintTop_toBottomOf="@id/tvAct2Title"
+                                app:layout_constraintEnd_toStartOf="@+id/btnPlay2" />
+
+                            <View
+                                android:id="@+id/btnPlay2"
+                                android:layout_width="44dp"
+                                android:layout_height="44dp"
+                                android:background="@drawable/bg_play_button_glass"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toEndOf="parent" />
+
+                            <ImageView
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/ic_play_arrow"
+                                app:tint="@color/brand_primary"
+                                app:layout_constraintStart_toStartOf="@id/btnPlay2"
+                                app:layout_constraintEnd_toEndOf="@id/btnPlay2"
+                                app:layout_constraintTop_toTopOf="@id/btnPlay2"
+                                app:layout_constraintBottom_toBottomOf="@id/btnPlay2" />
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </FrameLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Activity Card 3 -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/activity3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    app:cardElevation="0dp"
+                    app:cardBackgroundColor="@android:color/transparent"
+                    app:strokeWidth="0dp">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <View
+                            android:id="@+id/bgAct3"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/bg_glass_card_refined" />
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:padding="16dp">
+
+                            <com.google.android.material.card.MaterialCardView
+                                android:id="@+id/ivActivity3Container"
+                                android:layout_width="54dp"
+                                android:layout_height="54dp"
+                                app:cardCornerRadius="16dp"
+                                app:cardElevation="0dp"
+                                app:cardBackgroundColor="#20FFFFFF"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toBottomOf="parent">
+                                <ImageView
+                                    android:id="@+id/ivActivity3"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:padding="12dp"
+                                    android:src="@drawable/stress_rel"
+                                    android:background="@drawable/bg_play_button_glass" />
+                            </com.google.android.material.card.MaterialCardView>
+
+                            <TextView
+                                android:id="@+id/tvAct3Title"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="16dp"
+                                android:text="@string/instant_destress"
+                                android:textColor="@color/text_main"
+                                android:textSize="17sp"
+                                android:fontFamily="sans-serif-medium"
+                                app:layout_constraintStart_toEndOf="@id/ivActivity3Container"
+                                app:layout_constraintTop_toTopOf="@id/ivActivity3Container"
+                                app:layout_constraintEnd_toStartOf="@+id/btnPlay3" />
+
+                            <TextView
+                                android:id="@+id/tvAct3Desc"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:text="@string/instant_destress_subtitle"
+                                android:textColor="@color/text_sub"
+                                android:textSize="13sp"
+                                app:layout_constraintStart_toStartOf="@id/tvAct3Title"
+                                app:layout_constraintTop_toBottomOf="@id/tvAct3Title"
+                                app:layout_constraintEnd_toStartOf="@+id/btnPlay3" />
+
+                            <View
+                                android:id="@+id/btnPlay3"
+                                android:layout_width="44dp"
+                                android:layout_height="44dp"
+                                android:background="@drawable/bg_play_button_glass"
+                                app:layout_constraintTop_toTopOf="parent"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toEndOf="parent" />
+
+                            <ImageView
+                                android:layout_width="24dp"
+                                android:layout_height="24dp"
+                                android:src="@drawable/ic_play_arrow"
+                                app:tint="@color/brand_primary"
+                                app:layout_constraintStart_toStartOf="@id/btnPlay3"
+                                app:layout_constraintEnd_toEndOf="@id/btnPlay3"
+                                app:layout_constraintTop_toTopOf="@id/btnPlay3"
+                                app:layout_constraintBottom_toBottomOf="@id/btnPlay3" />
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+                    </FrameLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

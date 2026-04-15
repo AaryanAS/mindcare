@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer soft shadow for depth -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="32dp" />
+            <solid android:color="#0F000000" />
+        </shape>
+    </item>
+
+    <!-- Iridescent/Neon Edge Glow - Multi-colored border effect -->
+    <item android:bottom="1dp" android:left="1dp" android:right="1dp" android:top="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="32dp" />
+            <gradient
+                android:angle="45"
+                android:startColor="#66A7A1FF"
+                android:centerColor="#40FFFFFF"
+                android:endColor="#667EE7D1"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Frosted Glass Body -->
+    <item android:top="2dp" android:left="2dp" android:right="2dp" android:bottom="2dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="30dp" />
+            <gradient
+                android:angle="135"
+                android:startColor="#CCFFFFFF"
+                android:centerColor="#A6FFFFFF"
+                android:endColor="#80FFFFFF"
+                android:type="linear" />
+            <!-- High-quality thin white border for glass edge -->
+            <stroke
+                android:width="1.5dp"
+                android:color="#B3FFFFFF" />
+        </shape>
+    </item>
+
+    <!-- Subtle Interior Lighting/Reflection (Top Left) -->
+    <item android:top="8dp" android:left="20dp" android:right="80dp" android:bottom="140dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="20dp" />
+            <gradient
+                android:angle="0"
+                android:startColor="#4DFFFFFF"
+                android:endColor="#00FFFFFF"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Soft Bottom Lighting (Bottom Right) -->
+    <item android:top="140dp" android:left="80dp" android:right="12dp" android:bottom="12dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="20dp" />
+            <gradient
+                android:angle="180"
+                android:startColor="#1AFFFFFF"
+                android:endColor="#00FFFFFF"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

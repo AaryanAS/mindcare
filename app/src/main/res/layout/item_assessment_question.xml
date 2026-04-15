@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="20dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp"
+    app:strokeWidth="1dp"
+    app:strokeColor="#E2E8F0">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvQuestion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_main"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:lineHeight="24sp"
+            android:layout_marginBottom="16dp" />
+
+        <RadioGroup
+            android:id="@+id/rgOptions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/opt0"
+                style="@style/Widget.Material3.CompoundButton.RadioButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/opt_not_at_all"
+                android:textColor="@color/text_sub"
+                android:textSize="15sp"
+                android:padding="12dp"
+                android:layout_marginBottom="4dp"
+                android:background="@drawable/option_selector_bg"
+                android:button="@null"
+                android:drawableEnd="?android:attr/listChoiceIndicatorSingle" />
+
+            <RadioButton
+                android:id="@+id/opt1"
+                style="@style/Widget.Material3.CompoundButton.RadioButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/opt_several_days"
+                android:textColor="@color/text_sub"
+                android:textSize="15sp"
+                android:padding="12dp"
+                android:layout_marginBottom="4dp"
+                android:background="@drawable/option_selector_bg"
+                android:button="@null"
+                android:drawableEnd="?android:attr/listChoiceIndicatorSingle" />
+
+            <RadioButton
+                android:id="@+id/opt2"
+                style="@style/Widget.Material3.CompoundButton.RadioButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/opt_more_than_half"
+                android:textColor="@color/text_sub"
+                android:textSize="15sp"
+                android:padding="12dp"
+                android:layout_marginBottom="4dp"
+                android:background="@drawable/option_selector_bg"
+                android:button="@null"
+                android:drawableEnd="?android:attr/listChoiceIndicatorSingle" />
+
+            <RadioButton
+                android:id="@+id/opt3"
+                style="@style/Widget.Material3.CompoundButton.RadioButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/opt_nearly_everyday"
+                android:textColor="@color/text_sub"
+                android:textSize="15sp"
+                android:padding="12dp"
+                android:background="@drawable/option_selector_bg"
+                android:button="@null"
+                android:drawableEnd="?android:attr/listChoiceIndicatorSingle" />
+
+        </RadioGroup>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

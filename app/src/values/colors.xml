@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background: Clean Off-White (Warm & Subtle) -->
+    <color name="bg_soft">#F8FAFC</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Brand & Text (Modern & Friendly) -->
+    <color name="brand_primary">#6366F1</color> 
+    <color name="brand_secondary">#EC4899</color>
+    <color name="text_main">#1E293B</color>
+    <color name="text_sub">#64748B</color>
+    <color name="text_muted">#94A3B8</color>
+
+    <!-- Palette Shifting Colors (Dynamic Theme) -->
+    <color name="palette_morning_bg">#FFFBEB</color>
+    <color name="palette_morning_accent">#F59E0B</color>
+    <color name="palette_afternoon_bg">#EFF6FF</color>
+    <color name="palette_afternoon_accent">#3B82F6</color>
+    <color name="palette_evening_bg">#FAF5FF</color>
+    <color name="palette_evening_accent">#8B5CF6</color>
+
+    <!-- Mood Colors (Vibrant) -->
+    <color name="mood_excellent">#10B981</color>
+    <color name="mood_good">#34D399</color>
+    <color name="mood_neutral">#FBBF24</color>
+    <color name="mood_bad">#FB923C</color>
+    <color name="mood_terrible">#F87171</color>
+
+    <!-- Wellness Grid (Softer Pastels) -->
+    <color name="pastel_purple">#EEF2FF</color>
+    <color name="pastel_green">#ECFDF5</color>
+    <color name="pastel_blue">#EFF6FF</color>
+    <color name="pastel_rose">#FFF1F2</color>
+    
+    <!-- UI Elements -->
+    <color name="glass_stroke">#33FFFFFF</color>
+    <color name="card_stroke">#F1F5F9</color>
+    <color name="separator">#F1F5F9</color>
+
+    <!-- Mindfulness Categories -->
+    <color name="cat_meditation">#EEF2FF</color>
+    <color name="cat_breathing">#ECFDF5</color>
+    <color name="cat_stress">#FFF1F2</color>
+    <color name="cat_sleep">#FEF3C7</color>
+</resources>

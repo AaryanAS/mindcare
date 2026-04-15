@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Premium UI Palette -->
+    <color name="bg_main">#F8F9FE</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#1A1C1E</color>
+
+    <!-- Lavender Palette -->
+    <color name="lavender_primary">#A7A1FF</color>
+    <color name="lavender_light">#EBE9FF</color>
+    <color name="lavender_deep">#7C73E6</color>
+    
+    <!-- Mint Palette -->
+    <color name="mint_primary">#7EE7D1</color>
+    <color name="mint_light">#E5F9F5</color>
+    <color name="mint_deep">#58C7B1</color>
+
+    <!-- Glassmorphism Effects -->
+    <color name="glass_white">#CCFFFFFF</color>
+    <color name="glass_stroke">#26000000</color>
+
+    <!-- Text Hierarchy -->
+    <color name="text_main">#2D3142</color>
+    <color name="text_sub">#6C7289</color>
+    <color name="text_muted">#9094A6</color>
+
+    <!-- Vibrant Mood Palette (Ensures Visibility) -->
+    <color name="mood_excellent">#00D2BE</color> <!-- Vibrant Teal -->
+    <color name="mood_good">#8ADE56</color> <!-- Bright Green -->
+    <color name="mood_neutral">#4CA9FF</color> <!-- Azure Blue -->
+    <color name="mood_bad">#FF9F43</color> <!-- Warm Orange -->
+    <color name="mood_terrible">#FF5E7E</color> <!-- Coral Red -->
+
+    <!-- Emergency Palette -->
+    <color name="accent_red">#FF5E7E</color>
+    <color name="pastel_rose">#FFF0F3</color>
+
+    <!-- Wellness Category Colors -->
+    <color name="wellness_cream">#FFF4E6</color>
+    <color name="wellness_blue">#E0F2FE</color>
+
+    <!-- Missing Build Colors -->
+    <color name="meditation_bg_gradient_start">#EBE9FF</color>
+    <color name="meditation_bg_gradient_end">#F8F9FE</color>
+    <color name="meditation_main">#A7A1FF</color>
+    <color name="calm_teal">#7EE7D1</color>
+    <color name="pastel_blue">#E0F2FE</color>
+    <color name="accent_blue">#38BDF8</color>
+    <color name="pastel_purple">#F5F3FF</color>
+    <color name="accent_purple">#8B5CF6</color>
+    <color name="cat_meditation">#EDE9FE</color>
+    <color name="pastel_green">#F0FDF4</color>
+    <color name="pastel_amber">#FFFBEB</color>
+
+    <!-- Legacy Mappings -->
+    <color name="primary">@color/lavender_primary</color>
+    <item name="onPrimary" type="color">#FFFFFF</item>
+    <color name="primaryContainer">@color/lavender_light</color>
+    <color name="onPrimaryContainer">@color/lavender_deep</color>
+
+    <color name="secondary">@color/mint_primary</color>
+    <item name="onSecondary" type="color">#FFFFFF</item>
+    <color name="secondaryContainer">@color/mint_light</color>
+    <color name="onSecondaryContainer">@color/mint_deep</color>
+
+    <color name="surface">@color/white</color>
+    <color name="onSurface">@color/text_main</color>
+    <color name="surfaceVariant">@color/lavender_light</color>
+    <color name="onSurfaceVariant">@color/text_sub</color>
+
+    <color name="outline">#E0E0E0</color>
+    <color name="card_stroke">#F0F0F0</color>
+    <color name="separator">#F0F0F0</color>
+    <color name="mood_chip_stroke">#E0E0E0</color>
+
+    <color name="brand_primary">@color/lavender_primary</color>
+    <color name="brand_primary_light">@color/lavender_light</color>
+    <color name="bg_soft">@color/bg_main</color>
+
+    <color name="mood_5">@color/mood_excellent</color>
+    <color name="mood_4">@color/mood_good</color>
+    <color name="mood_3">@color/mood_neutral</color>
+    <color name="mood_2">@color/mood_bad</color>
+    <color name="mood_1">@color/mood_terrible</color>
+
+    <color name="insight_gradient_start">#A7A1FF</color>
+    <color name="insight_gradient_end">#7EE7D1</color>
+
+</resources>

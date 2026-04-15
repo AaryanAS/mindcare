@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_soft"
+    tools:context=".AssessmentActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        app:elevation="0dp">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:navigationIcon="@drawable/ic_arrow_back"
+            app:navigationIconTint="@color/text_main"
+            app:title="Self Assessment"
+            app:titleCentered="true"
+            app:titleTextAppearance="@style/TextAppearance.Material3.TitleLarge"
+            app:titleTextColor="@color/text_main" />
+            
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/progressAssessment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="12dp"
+            app:trackColor="@color/mood_chip_stroke"
+            app:indicatorColor="@color/brand_primary"
+            app:trackThickness="6dp"
+            app:trackCornerRadius="3dp" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/nsvAssessment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:clipToPadding="false"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipChildren="false">
+
+            <!-- Question Container -->
+            <LinearLayout
+                android:id="@+id/llQuestionContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="24dp"
+                android:paddingTop="32dp"
+                android:paddingBottom="40dp"
+                android:visibility="visible">
+
+                <TextView
+                    android:id="@+id/tvQuestionCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Question 1 of 15"
+                    android:textColor="@color/brand_primary"
+                    android:textSize="14sp"
+                    android:textAllCaps="true"
+                    android:letterSpacing="0.1"
+                    android:fontFamily="sans-serif-black" />
+
+                <TextView
+                    android:id="@+id/tvCurrentQuestion"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Question text goes here..."
+                    android:textColor="@color/text_main"
+                    android:textSize="26sp"
+                    android:fontFamily="sans-serif-black"
+                    android:lineSpacingExtra="4dp" />
+
+                <RadioGroup
+                    android:id="@+id/rgOptions"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="48dp"
+                    android:orientation="vertical">
+
+                    <RadioButton
+                        android:id="@+id/opt0"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp"
+                        android:text="@string/opt_not_at_all"
+                        android:padding="20dp"
+                        android:textColor="@color/option_text_color_selector"
+                        android:textSize="16sp"
+                        android:fontFamily="sans-serif-medium"
+                        android:background="@drawable/option_selector_bg"
+                        android:button="@null"
+                        android:elevation="2dp"
+                        android:stateListAnimator="@null" />
+
+                    <RadioButton
+                        android:id="@+id/opt1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp"
+                        android:text="@string/opt_several_days"
+                        android:padding="20dp"
+                        android:textColor="@color/option_text_color_selector"
+                        android:textSize="16sp"
+                        android:fontFamily="sans-serif-medium"
+                        android:background="@drawable/option_selector_bg"
+                        android:button="@null"
+                        android:elevation="2dp"
+                        android:stateListAnimator="@null" />
+
+                    <RadioButton
+                        android:id="@+id/opt2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp"
+                        android:text="@string/opt_more_than_half"
+                        android:padding="20dp"
+                        android:textColor="@color/option_text_color_selector"
+                        android:textSize="16sp"
+                        android:fontFamily="sans-serif-medium"
+                        android:background="@drawable/option_selector_bg"
+                        android:button="@null"
+                        android:elevation="2dp"
+                        android:stateListAnimator="@null" />
+
+                    <RadioButton
+                        android:id="@+id/opt3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/opt_nearly_everyday"
+                        android:padding="20dp"
+                        android:textColor="@color/option_text_color_selector"
+                        android:textSize="16sp"
+                        android:fontFamily="sans-serif-medium"
+                        android:background="@drawable/option_selector_bg"
+                        android:button="@null"
+                        android:elevation="2dp"
+                        android:stateListAnimator="@null" />
+                </RadioGroup>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnNext"
+                    android:layout_width="match_parent"
+                    android:layout_height="64dp"
+                    android:layout_marginTop="48dp"
+                    android:text="Next Question"
+                    android:textAllCaps="false"
+                    android:textSize="18sp"
+                    android:fontFamily="sans-serif-black"
+                    android:textColor="@color/white"
+                    app:cornerRadius="24dp"
+                    app:elevation="4dp"
+                    android:backgroundTint="@color/brand_primary" />
+
+            </LinearLayout>
+
+            <!-- Result Container -->
+            <LinearLayout
+                android:id="@+id/llResultContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp"
+                android:gravity="center"
+                android:visibility="gone">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:cardBackgroundColor="@color/white"
+                    app:cardElevation="8dp"
+                    app:strokeWidth="0dp"
+                    app:shapeAppearanceOverlay="@style/ShapeAppearance.Mindcare.Bubbly">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="32dp"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:id="@+id/ivResultIcon"
+                            android:layout_width="80dp"
+                            android:layout_height="80dp"
+                            android:layout_marginBottom="24dp"
+                            android:src="@drawable/ic_tool_assessments"
+                            app:tint="@color/brand_primary" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Assessment Summary"
+                            android:textColor="@color/text_muted"
+                            android:textSize="13sp"
+                            android:textAllCaps="true"
+                            android:letterSpacing="0.1"
+                            android:fontFamily="sans-serif-black" />
+
+                        <TextView
+                            android:id="@+id/tvRiskLevel"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp"
+                            android:text="Moderate"
+                            android:textColor="@color/brand_primary"
+                            android:textSize="36sp"
+                            android:fontFamily="sans-serif-black" />
+
+                        <View
+                            android:layout_width="60dp"
+                            android:layout_height="3dp"
+                            android:layout_marginTop="24dp"
+                            android:background="@color/mood_chip_stroke" />
+
+                        <TextView
+                            android:id="@+id/tvSuggestion"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="24dp"
+                            android:gravity="center"
+                            android:lineSpacingExtra="6dp"
+                            android:textColor="@color/text_main"
+                            android:textSize="16sp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="Suggestions go here..." />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnResultAction"
+                            android:layout_width="match_parent"
+                            android:layout_height="64dp"
+                            android:layout_marginTop="40dp"
+                            android:text="Back to Dashboard"
+                            android:textAllCaps="false"
+                            android:textSize="18sp"
+                            android:fontFamily="sans-serif-black"
+                            app:cornerRadius="24dp"
+                            android:backgroundTint="@color/bg_soft"
+                            android:textColor="@color/text_main"
+                            app:strokeWidth="1.5dp"
+                            app:strokeColor="@color/mood_chip_stroke" />
+
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+        </FrameLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,222 @@
+<resources>
+    <string name="app_name">MindCare</string>
+    <string name="how_are_you_feeling">How are you feeling today?</string>
+    <string name="very_happy">Very Happy</string>
+    <string name="happy">Happy</string>
+    <string name="neutral">Neutral</string>
+    <string name="sad">Sad</string>
+    <string name="awful">Awful</string>
+    <string name="journal_hint">Journal your thoughts&#8230;</string>
+    <string name="save_entry">Save Entry</string>
+    <string name="history">History</string>
+    <string name="mood_label">Mood: %1$s</string>
+    <string name="please_select_mood">Please select a mood</string>
+    <string name="saved">Saved!</string>
+
+    <string name="self_assessment">Self Assessment</string>
+    <string name="assessment_description">Take a quick check-in on your mental well-being.</string>
+    <string name="start_assessment">Start Assessment</string>
+    
+    <!-- Improved Conversational Options -->
+    <string name="opt_not_at_all">Never / Not at all</string>
+    <string name="opt_several_days">Sometimes (a few days)</string>
+    <string name="opt_more_than_half">Often (most of the week)</string>
+    <string name="opt_nearly_everyday">Nearly every single day</string>
+
+    <!-- Improved, Less Vague Assessment Questions -->
+    <string name="q_interest">Have you found it hard to get excited about things you usually enjoy?</string>
+    <string name="q_depressed">Have you felt a persistent sense of sadness or \"emptiness\" lately?</string>
+    <string name="q_sleep">Did you struggle to fall asleep, stay asleep, or find yourself sleeping too much?</string>
+    <string name="q_energy">Have you felt physically or mentally drained, even without doing much work?</string>
+    <string name="q_appetite">Has your appetite felt significantly different (either eating too much or not enough)?</string>
+    <string name="q_failure">Have you been overly critical of yourself or felt like you\'ve let others down?</string>
+    <string name="q_focus">Was it difficult to keep your mind on a single task, like reading or a conversation?</string>
+    <string name="q_moving">Did you feel noticeably slower in your movements or, conversely, too fidgety to sit still?</string>
+    <string name="q_nervous">Have you felt \"on edge,\" restless, or like you couldn\'t stay calm?</string>
+    <string name="q_worrying">Did you find it nearly impossible to stop your thoughts from racing about things?</string>
+    <string name="q_too_much_worry">Have you spent a lot of time worrying about small details that usually don\'t bother you?</string>
+    <string name="q_trouble_relaxing">Was it hard to just \"switch off\" your brain and let yourself truly rest?</string>
+    <string name="q_restless">Have you felt a physical sense of tension in your body that you couldn\'t shake off?</string>
+    <string name="q_irritable">Have you felt more \"snappy\" or easily annoyed with the people around you?</string>
+    <string name="q_afraid">Have you felt a sudden sense of dread or fear, as if something bad was about to happen?</string>
+
+    <string name="submit_assessment">Submit Assessment</string>
+    <string name="your_result">Your Result</string>
+    <string name="risk_low">Low Risk</string>
+    <string name="risk_moderate">Moderate Risk</string>
+    <string name="risk_high">High Risk</string>
+    <string name="risk_very_high">Severe Impact</string>
+    
+    <string name="suggestion_low">You seem to be doing well. Continue practicing mindfulness and self-care to maintain your balance.</string>
+    <string name="suggestion_moderate">You might be experiencing some stress or low mood. Consider talking to a friend or using our breathing exercises daily.</string>
+    <string name="suggestion_high">Your scores indicate significant distress. We strongly recommend seeking support from a counselor or professional.</string>
+    <string name="suggestion_severe">Please reach out for professional help immediately. You don\'t have to carry this burden alone.</string>
+
+    <string name="mindfulness_selfcare">Mindfulness &amp; Self-care</string>
+    <string name="mindfulness_desc">Techniques to help you stay calm and focused.</string>
+    <string name="guided_meditation">Guided Meditation</string>
+    <string name="meditation_desc">Calm your mind with a short guided session.</string>
+    <string name="breathing_exercises">Breathing Exercises</string>
+    <string name="breathing_desc">Simple patterns to reduce stress instantly.</string>
+    <string name="stress_relief">Stress-relief Activities</string>
+    <string name="stress_desc">Small actions to lighten your mental load.</string>
+    <string name="sleep_tips">Sleep Improvement</string>
+    <string name="sleep_desc">Tips for a more restful and deep sleep.</string>
+
+    <string name="play_audio">Play Session</string>
+    <string name="stop_audio">Stop Session</string>
+    <string name="start_breathing">Start Breathing</string>
+    <string name="inhale">Inhale&#8230;</string>
+    <string name="exhale">Exhale&#8230;</string>
+    
+    <string name="tip_sleep_1">Maintain a consistent sleep schedule.</string>
+    <string name="tip_sleep_2">Create a restful environment (cool, dark, quiet).</string>
+    <string name="tip_sleep_3">Limit screen time an hour before bed.</string>
+    <string name="tip_stress_1">Try the 5&#8211;4&#8211;3&#8211;2&#8211;1 grounding technique.</string>
+    <string name="tip_stress_2">Take a 10-minute walk in nature.</string>
+    <string name="tip_stress_3">Write down three things you\u0027re grateful for.</string>
+
+    <string name="discover_calm">Discover Calm</string>
+    <string name="daily_wellness">Daily Wellness</string>
+    <string name="choose_session">Choose your session</string>
+    <string name="zen_morning">Zen Morning</string>
+    <string name="zen_morning_desc">10 min &#8226; Focus &amp; Clarity</string>
+    <string name="deep_sleep">Deep Sleep</string>
+    <string name="deep_sleep_desc">15 min &#8226; Deep Relaxation</string>
+    <string name="breathing_tech">Breathing Techniques</string>
+    <string name="box_breathing">Box Breathing</string>
+    <string name="box_breathing_desc">4&#8211;4&#8211;4&#8211;4 Technique</string>
+    <string name="restful_sleep_tips">Restful Sleep Tips</string>
+    <string name="sleep_hygiene_desc">Learn how to improve your sleep hygiene.</string>
+    <string name="stress_relief_actions">Quick actions to calm your mind.</string>
+
+    <string name="mindful_breathing">Mindful Breathing Mix</string>
+    <string name="mindful_breathing_desc">Guided meditation + Box breathing</string>
+
+    <string name="back">Back</string>
+    <string name="menu">Menu</string>
+    <string name="relax_wellbeing">Relax your mind and improve your well-being</string>
+    <string name="guided_meditation_split">Guided\nMeditation</string>
+    <string name="breathing_exercises_split">Breathing\nExercises</string>
+    <string name="stress_relief_split">Stress-Relief\nActivities</string>
+    <string name="sleep_improvement_split">Sleep\nImprovement</string>
+    <string name="popular_activities">Popular Activities</string>
+    <string name="alternate_nostril_title">Alternate Nostril Breathing</string>
+    <string name="alternate_nostril_desc">Technique to balance energy</string>
+    <string name="box_breathing_title">Box Breathing 4&#8211;4&#8211;4&#8211;4</string>
+    <string name="box_breathing_sub">Calm and focused in four counts</string>
+    <string name="duration_8min">8 min</string>
+    <string name="duration_5min">5 min</string>
+    <string name="duration_10min">10 min</string>
+
+    <string name="welcome_back">Welcome back,</string>
+    <string name="hows_your_mind">How\'s your mind today?</string>
+    <string name="daily_log">Daily Log</string>
+    <string name="assessment_prompt">Evaluate your mental well-being with our clinical screening tools.</string>
+    <string name="recent_reflections">Recent Reflections</string>
+    <string name="mindfulness_icon_desc">Mindfulness Icon</string>
+    <string name="assessment_icon_desc">Assessment Icon</string>
+
+    <string name="awareness_title">Awareness &amp; Education</string>
+    <string name="awareness_desc">Learn about mental health and break the myths.</string>
+    <string name="articles_title">Mental Health Articles</string>
+    <string name="myth_busting_title">Myth-Busting</string>
+    <string name="student_tips_title">Student Wellness Tips</string>
+    <string name="awareness_icon_desc">Awareness Icon</string>
+
+    <string name="emergency_title">Emergency Support</string>
+    <string name="emergency_desc">Immediate help when you need it most.</string>
+    <string name="emergency_icon_desc">Emergency Icon</string>
+    <string name="helplines_title">Crisis Helplines</string>
+    <string name="call_emergency_contacts">Call Emergency Contacts</string>
+    <string name="crisis_guidance_title">Crisis Guidance</string>
+    <string name="crisis_guidance_desc">Steps to take if you or someone else is in immediate danger.</string>
+    <string name="helpline_name_1">National Suicide Prevention Lifeline</string>
+    <string name="helpline_number_1">988</string>
+    <string name="helpline_name_2">Crisis Text Line</string>
+    <string name="helpline_number_2">741741</string>
+    <string name="step_1">Take five deep breaths.</string>
+    <string name="step_2">Acknowledge your surroundings.</string>
+    <string name="step_3">Reach out to one of the professional helplines listed above.</string>
+    <string name="step_4">If in danger, call local emergency services.</string>
+
+    <string name="brand_name">MindCare</string>
+    <string name="greeting_aaryan">Good morning, Aaryan</string>
+    <string name="hows_your_mood">How\u0027s your mood?</string>
+    <string name="weekly_insight_label">WEEKLY INSIGHT</string>
+    <string name="weekly_stat_placeholder">Mostly Okay &#8211; 28%</string>
+    <string name="view_full_report">View full report</string>
+    <string name="wellness_tools_label">Wellness Tools</string>
+    <string name="mindfulness_label">Mindfulness</string>
+    <string name="daily_tips_label">Daily Tips</string>
+    <string name="assessments_label">Assessments</string>
+    <string name="emergency_label">Emergency</string>
+    <string name="view_all">See all</string>
+    <string name="profile_avatar_desc">User profile</string>
+    <string name="notification_bell_desc">Notifications</string>
+    <string name="hero_icon_desc">Hero Icon</string>
+    <string name="mood_icon_desc">Mood Icon</string>
+    <string name="tool_icon_desc">Tool Icon</string>
+
+    <!-- Design Strings -->
+    <string name="find_your_calm">Find Your Calm</string>
+    <string name="mindfulness_subtitle">Guided sessions to help you navigate through the day.</string>
+    <string name="recommended_sessions">Recommended Sessions</string>
+    <string name="morning_clarity">Morning Clarity</string>
+    <string name="morning_clarity_desc">5 min • Focus &amp; Energy</string>
+    <string name="deep_relaxation_subtitle">10 min • Mindful Rest</string>
+    <string name="instant_destress">Instant De-stress</string>
+    <string name="instant_destress_subtitle">3 min • Quick Relief</string>
+    <string name="read_article">Read Article</string>
+    <string name="todays_feature">TODAY\'S FEATURE</string>
+    <string name="learn_grow">Learn &amp; Grow</string>
+    <string name="myth_busters">Myth Busters</string>
+    <string name="collections">Collections</string>
+    <string name="morning_clarity_title">Morning Clarity</string>
+    <string name="morning_clarity_sub">5 MIN • FOCUS &amp; ENERGY</string>
+    <string name="play_icon_desc">Play session</string>
+
+    <!-- Logging Strings -->
+    <string name="reflection_title">Daily Reflection</string>
+    <string name="i_feel_label">RIGHT NOW, I FEEL</string>
+    <string name="on_your_mind">What\'s on your mind?</string>
+    <string name="add_note">Add a note</string>
+    <string name="note_hint">How was your day truly?</string>
+    <string name="complete_reflection">Complete Reflection</string>
+    <string name="moment_for_yourself">Take a moment for yourself.</string>
+    <string name="weekly_reflection">Weekly Reflection</string>
+    <string name="discover_patterns">Discover your patterns...</string>
+    <string name="how_are_you_feeling_today">How are you feeling today?</string>
+    <string name="time_for_breather">Time for a breather?</string>
+    <string name="quick_session_help">A quick session can help.</string>
+    <string name="start">Start</string>
+
+    <string name="track_your_mood">Track Your Mood</string>
+    <string name="insight_of_the_day">INSIGHT OF THE DAY</string>
+    <string name="start_journey_log">Start your journey by logging your first mood.</string>
+    <string name="view_detailed_insights">View Detailed Insights</string>
+
+    <string name="streak">Streak</string>
+    <string name="initial_streak_count">0</string>
+
+    <!-- Greeting Strings -->
+    <string name="greeting_morning">Good morning, %1$s</string>
+    <string name="greeting_afternoon">Good afternoon, %1$s</string>
+    <string name="greeting_evening">Good evening, %1$s</string>
+    <string name="greeting_night">Time to rest, %1$s</string>
+    <string name="zero_streak">0</string>
+
+    <!-- Insight Strings -->
+    <string name="insight_excellent">You\'re doing amazing! Keep up the positive energy.</string>
+    <string name="insight_bad">It\'s okay to have tough days. Remember to be kind to yourself.</string>
+    <string name="insight_neutral">Steady progress is good progress. How about a quick breather?</string>
+
+    <!-- Mindfulness Activities -->
+    <string name="category_activities_title">%1$s Activities</string>
+
+    <!-- Wellness Feature Subtitles -->
+    <string name="explore_sessions">Explore sessions</string>
+    <string name="learn_grow_subtitle">Learn &amp; Grow</string>
+    <string name="track_progress">Track Progress</string>
+    <string name="get_help">Get Help</string>
+</resources>

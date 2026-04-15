@@ -1,0 +1,102 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Overall Centering Group -->
+    <group
+        android:translateX="14"
+        android:translateY="14">
+        
+        <!-- Brain Left (Purples/Blues) -->
+        <path
+            android:pathData="M34,14c-8.8,0 -16,7.2 -16,16c0,1.2 0.1,2.4 0.4,3.5c-4.7,1.9 -8.4,6.4 -8.4,11.5c0,4.2 2.5,7.8 6.1,9.6c-0.1,0.5 -0.1,0.9 -0.1,1.4c0,8.8 7.2,16 16,16c1.5,0 2.9,-0.2 4.3,-0.6"
+            android:strokeWidth="3"
+            android:strokeColor="#2D3261"
+            android:strokeLineCap="round">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="10"
+                    android:startY="14"
+                    android:endX="40"
+                    android:endY="72"
+                    android:type="linear">
+                    <item android:color="#C2CDFF" android:offset="0" />
+                    <item android:color="#7D8CFF" android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Nature Right (Green/Leaf) -->
+        <path
+            android:pathData="M40,72c15,0 28,-12 28,-30c0,-8 -4,-15 -10,-20c2,10 -2,22 -10,30c-5,5 -8,10 -8,20"
+            android:strokeWidth="3"
+            android:strokeColor="#2D3261"
+            android:strokeLineCap="round">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="40"
+                    android:startY="22"
+                    android:endX="68"
+                    android:endY="72"
+                    android:type="linear">
+                    <item android:color="#B5E48C" android:offset="0" />
+                    <item android:color="#86D9B5" android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Sun/Amber Glow (Top Right) -->
+        <path
+            android:pathData="M48,12c8,0 15,5 18,12c-4,-2 -9,-3 -14,-3c-5,0 -9,1 -13,3c2,-7 9,-12 9,-12"
+            android:strokeWidth="0">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="40"
+                    android:startY="12"
+                    android:endX="66"
+                    android:endY="24"
+                    android:type="linear">
+                    <item android:color="#FFE082" android:offset="0" />
+                    <item android:color="#FFB74D" android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Central Heart (Warmth/Care) -->
+        <path
+            android:pathData="M40,32c0,-3 -2,-5 -5,-5c-3,0 -5,2 -5,5c0,5 10,12 10,12s10,-7 10,-12c0,-3 -2,-5 -5,-5c-3,0 -5,2 -5,5"
+            android:strokeWidth="2"
+            android:strokeColor="#2D3261"
+            android:strokeLineCap="round">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="30"
+                    android:startY="27"
+                    android:endX="50"
+                    android:endY="44"
+                    android:type="linear">
+                    <item android:color="#FFADC1" android:offset="0" />
+                    <item android:color="#FF9999" android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        
+        <!-- Inner Brain Details (Line art) -->
+        <path
+            android:pathData="M24,38c4,0 6,-2 6,-6M24,52c6,0 10,-4 10,-10"
+            android:strokeWidth="2"
+            android:strokeColor="#2D3261"
+            android:strokeLineCap="round" />
+            
+        <!-- Leaf Vein -->
+        <path
+            android:pathData="M45,62c5,-5 12,-12 12,-20"
+            android:strokeWidth="2"
+            android:strokeColor="#2D3261"
+            android:strokeLineCap="round" />
+
+    </group>
+</vector>

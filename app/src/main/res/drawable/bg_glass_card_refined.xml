@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 1. Deep Outer Shadow (Soft Ambient) -->
+    <item>
+        <shape android:shape="rectangle">
+            <padding android:bottom="2dp" android:left="2dp" android:right="2dp" android:top="2dp" />
+            <solid android:color="#0D000000" />
+            <corners android:radius="32dp" />
+        </shape>
+    </item>
+
+    <!-- 2. The Main Frosted Body -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#B3FFFFFF"
+                android:centerColor="#26FFFFFF"
+                android:endColor="#4DFFFFFF"
+                android:angle="135" />
+            <corners android:radius="30dp" />
+            <!-- Bright Specular Border -->
+            <stroke
+                android:width="1.5dp"
+                android:color="#F2FFFFFF" />
+        </shape>
+    </item>
+
+    <!-- 3. Top-Left Glossy Highlight (Simulating Light Source) -->
+    <item android:left="2dp" android:top="2dp" android:right="60dp" android:bottom="80dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#66FFFFFF"
+                android:endColor="#00FFFFFF"
+                android:angle="135" />
+            <corners android:radius="28dp" />
+        </shape>
+    </item>
+
+    <!-- 4. Bottom-Right Subtle Rim Light -->
+    <item android:left="100dp" android:top="110dp" android:right="2dp" android:bottom="2dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#00FFFFFF"
+                android:endColor="#1AFFFFFF"
+                android:angle="135" />
+            <corners android:radius="28dp" />
+        </shape>
+    </item>
+
+    <!-- 5. Inner Refraction Ring (Double Edge Effect) -->
+    <item android:top="3dp" android:left="3dp" android:right="3dp" android:bottom="3dp">
+        <shape android:shape="rectangle">
+            <stroke
+                android:width="1dp"
+                android:color="#33FFFFFF" />
+            <corners android:radius="27dp" />
+        </shape>
+    </item>
+
+    <!-- 6. Vertical Gleam (Refraction Line) -->
+    <item android:left="15dp" android:top="20dp" android:right="15dp" android:bottom="20dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="0"
+                android:startColor="#00FFFFFF"
+                android:centerColor="#08FFFFFF"
+                android:endColor="#00FFFFFF" />
+        </shape>
+    </item>
+</layer-list>
